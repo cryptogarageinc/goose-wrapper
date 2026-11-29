@@ -8,11 +8,11 @@ require (
 	github.com/joho/godotenv v1.5.1
 	github.com/mfridman/xflag v0.1.0
 	github.com/microsoft/go-mssqldb v1.12.0
-	github.com/pressly/goose/v3 v3.30.1
+	github.com/pressly/goose/v3 v3.30.2
 	github.com/tursodatabase/libsql-client-go v0.0.0-20260528064733-9d5d30a29a60
 	github.com/vertica/vertica-sql-go v1.3.9
-	github.com/ydb-platform/ydb-go-sdk/v3 v3.157.1
-	modernc.org/sqlite v1.62.0
+	github.com/ydb-platform/ydb-go-sdk/v3 v3.158.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
@@ -43,7 +43,6 @@ require (
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
-	github.com/sethvargo/go-retry v0.5.0 // indirect
 	github.com/shopspring/decimal v1.6.0 // indirect
 	github.com/ydb-platform/ydb-go-genproto v0.0.0-20260810123728-f0c151ab31b9 // indirect
 	go.opentelemetry.io/otel v1.47.0 // indirect
