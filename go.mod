@@ -11,7 +11,7 @@ require (
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/tursodatabase/libsql-client-go v0.0.0-20260528064733-9d5d30a29a60
 	github.com/vertica/vertica-sql-go v1.4.0
-	github.com/ydb-platform/ydb-go-sdk/v3 v3.158.4
+	github.com/ydb-platform/ydb-go-sdk/v3 v3.159.1
 	modernc.org/sqlite v1.64.0
 )
 
@@ -44,7 +44,7 @@ require (
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
 	github.com/shopspring/decimal v1.6.0 // indirect
-	github.com/ydb-platform/ydb-go-genproto v0.0.0-20260810123728-f0c151ab31b9 // indirect
+	github.com/ydb-platform/ydb-go-genproto v0.0.0-20261203151458-31e18c080d07 // indirect
 	go.opentelemetry.io/otel v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
