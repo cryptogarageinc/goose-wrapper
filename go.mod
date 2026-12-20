@@ -11,7 +11,7 @@ require (
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/tursodatabase/libsql-client-go v0.0.0-20260528064733-9d5d30a29a60
 	github.com/vertica/vertica-sql-go v1.4.0
-	github.com/ydb-platform/ydb-go-sdk/v3 v3.159.1
+	github.com/ydb-platform/ydb-go-sdk/v3 v3.159.7
 	modernc.org/sqlite v1.64.0
 )
 
