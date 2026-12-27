@@ -3,7 +3,7 @@ module github.com/cryptogarageinc/goose-wrapper/v3
 go 1.26.11
 
 require (
-	github.com/ClickHouse/clickhouse-go/v2 v2.52.0
+	github.com/ClickHouse/clickhouse-go/v2 v2.53.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/joho/godotenv v1.5.1
 	github.com/mfridman/xflag v0.1.0
@@ -11,7 +11,7 @@ require (
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/tursodatabase/libsql-client-go v0.0.0-20260528064733-9d5d30a29a60
 	github.com/vertica/vertica-sql-go v1.4.0
-	github.com/ydb-platform/ydb-go-sdk/v3 v3.159.7
+	github.com/ydb-platform/ydb-go-sdk/v3 v3.160.2
 	modernc.org/sqlite v1.64.0
 )
 
